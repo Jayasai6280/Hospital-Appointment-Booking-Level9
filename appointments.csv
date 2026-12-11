@@ -1,0 +1,11 @@
+Appointment_ID,Patient_Name,Doctor_Name,Department,Appointment_Date,Appointment_Time,Status,Fee
+1,Rahul,Dr. Sharma,Cardiology,2026-12-12,09:00,Booked,500
+2,Anjali,Dr. Reddy,Neurology,2026-12-12,10:00,Booked,700
+3,Kiran,Dr. Kumar,Orthopedics,2026-12-13,11:00,Completed,600
+4,Priya,Dr. Mehta,Dermatology,2026-12-13,12:00,Cancelled,400
+5,Arjun,Dr. Rao,Cardiology,2026-12-14,09:30,Booked,500
+6,Sneha,Dr. Sharma,Cardiology,2026-12-14,10:30,Completed,500
+7,Vikram,Dr. Reddy,Neurology,2026-12-15,11:30,Booked,700
+8,Divya,Dr. Kumar,Orthopedics,2026-12-15,12:30,Booked,600
+9,Manoj,Dr. Mehta,Dermatology,2026-12-16,09:00,Completed,400
+10,Keerthi,Dr. Rao,Cardiology,2026-12-16,10:00,Booked,500

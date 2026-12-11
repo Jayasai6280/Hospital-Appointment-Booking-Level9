@@ -1,0 +1,7 @@
+{
+    "project_name": "Hospital Appointment Booking",
+    "data_file": "appointments.csv",
+    "log_file": "hospital_errors.log",
+    "benchmark_runs": 5,
+    "large_dataset_size": 100000
+}
